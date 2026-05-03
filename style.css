@@ -60,23 +60,31 @@
         font-size: 1.3rem;
       }
 
-      pre, code {
+      pre {
         background-color: var(--code-bg);
         color: var(--code-color);
         font-family: "JetBrains Mono", monospace;
         font-size: 0.9rem;
-        padding: 12px;
+        padding: 16px;
         border-radius: 8px;
         overflow-x: auto;
-        display: block;
         line-height: 1.4;
         margin-bottom: 10px;
-        /* margin-top: 10px; */
       }
 
-      code:not(pre code) {
-        display: inline;
+      code {
+        background-color: var(--code-bg);
+        color: var(--code-color);
+        font-family: "JetBrains Mono", monospace;
+        font-size: 0.9rem;
         padding: 2px 6px;
+        border-radius: 4px;
+      }
+
+      pre code {
+        background-color: transparent;
+        padding: 0;
+        border-radius: 0;
       }
 
       p {
