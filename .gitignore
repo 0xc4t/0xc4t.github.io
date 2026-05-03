@@ -1,0 +1,3 @@
+# Ignore the generator scripts and templates if you don't want them tracked
+_generator/
+_posts/

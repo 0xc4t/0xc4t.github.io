@@ -93,6 +93,12 @@
         margin-right: 15px;
         font-weight: bold;
         color: var(--nav-color);
+        display: inline-block;
+        transition: transform 0.2s ease, color 0.2s ease;
+      }
+
+      nav a:hover {
+        transform: translateY(-2px);
       }
 
       hr {
@@ -174,6 +180,15 @@
         margin-bottom: 0.5rem;
       }
 
+      .links p {
+        text-align: left;
+        transition: transform 0.2s ease;
+      }
+      
+      .links p:hover {
+        transform: translateX(5px);
+      }
+
       @media (max-width: 768px) {
        body {
           margin: 15px auto;
@@ -247,5 +262,15 @@
 
         #content ul, #content ol {
           padding-left: 1.5rem;
+        }
+
+        .links p {
+          margin-bottom: 15px;
+        }
+
+        #content table {
+          display: block;
+          overflow-x: auto;
+          white-space: nowrap;
         }
       }

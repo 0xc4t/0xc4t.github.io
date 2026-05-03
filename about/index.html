@@ -101,6 +101,12 @@
         margin-right: 15px;
         font-weight: bold;
         color: var(--nav-color);
+        display: inline-block;
+        transition: transform 0.2s ease, color 0.2s ease;
+      }
+
+      nav a:hover {
+        transform: translateY(-2px);
       }
 
       hr {
@@ -252,6 +258,12 @@
         #content ul, #content ol {
           padding-left: 1.5rem;
         }
+
+        #content table {
+          display: block;
+          overflow-x: auto;
+          white-space: nowrap;
+        }
       }
   </style>
 </head>
@@ -261,21 +273,23 @@
       <i>Web Security & Active Directory Security</i>
     </p>
     <nav>
-      <a href="/index.html">/posts</a>
+      <a href="/">posts</a>
+      <a href="/about">about</a>
+      <a href="https://github.com/0xc4t">github</a>
     </nav>
     <hr>
   <h1>About Me</h1>
   <p>
-    Hello 👏 I'm <b>Varel Immanuel</b> and I'm 18 years old (just graduated from elementary school).
+    Hello, I'm <b>Varel Valensio</b>, a 19-year-old Cybersecurity Professional with a strong passion for offensive security.
   </p>
   <p>
-    Now I'm focusing on improving my skills in <b>Cyber Security Pentesting</b> by doing Bug Bounty Hunting and learning more through online courses. 👨‍💻
+    I am actively honing my expertise in <b>Penetration Testing</b> by participating in Bug Bounty programs and continuously expanding my knowledge through specialized industry training.
   </p>
   <p>
-    I enjoy learning a lot of things related to <b>cybersecurity (red team)</b>. Currently, I'm focusing on <b>Active Directory Pentesting & Red Teaming</b>, while also being quite interested in <b>reverse engineering</b>. 📌
+    My primary focus revolves around <b>Red Teaming</b> and <b>Active Directory Pentesting</b>. Additionally, I have a profound interest in exploring the technical intricacies of <b>Reverse Engineering</b>.
   </p>
   <p>
-    I also have experience in penetration testing websites, network infrastructure, android applications, and EDC machines. However, I decided to focus more on <b>Web Application Pentest</b>, <b>Infrastructure Pentest</b> (Active Directory, Linux Server, Routers, Wireless, etc), and <b>Red Teaming</b>. 💡
+    I possess hands-on experience in conducting penetration tests across various domains, including Web Applications, Network Infrastructure, Android Applications, and EDC Machines. However, my core specialization lies in <b>Web Application Penetration Testing</b>, <b>Infrastructure Assessments</b> (Active Directory, Linux Servers, Routers, Wireless Networks), and advanced <b>Red Teaming</b> operations.
   </p>
   <hr>
   <div class="social-icons">
@@ -283,7 +297,7 @@
     <a href="https://x.com/0x0c4t" target="_blank"><i class="fab fa-x-twitter"></i></a>
   </div>
   <div class="footer">
-    © 2025 0xc4t Notes
+    © 2026 0xc4t Notes
   </div>
 </body>
 </html>
