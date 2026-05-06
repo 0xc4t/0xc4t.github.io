@@ -128,14 +128,18 @@
       }
 
       nav {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 15px;
         margin-top: 10px;
       }
 
       nav a {
-        margin-right: 15px;
         font-weight: bold;
         color: var(--nav-color);
         display: inline-block;
+        line-height: 32px;
         transition: transform 0.2s ease, color 0.2s ease;
       }
 
@@ -154,7 +158,6 @@
         display: inline-flex;
         align-items: center;
         justify-content: center;
-        margin-left: 2px;
         vertical-align: middle;
         transition: border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
       }
@@ -288,10 +291,12 @@
           font-size: 1.1rem;
         }
 
+        nav {
+          gap: 10px;
+        }
+
         nav a {
-          margin-right: 10px;
-          display: inline-block;
-          margin-bottom: 5px;
+          line-height: 32px;
         }
 
         pre {
@@ -328,8 +333,11 @@
           font-size: 1rem;
         }
 
+        nav {
+          gap: 8px;
+        }
+
         nav a {
-          margin-right: 8px;
           font-size: 0.9rem;
         }
 
