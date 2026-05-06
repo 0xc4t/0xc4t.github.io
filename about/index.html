@@ -6,11 +6,13 @@
   <title>About - 0xc4t Notes</title>
   <link rel="icon" type="image/x-icon" href="https://raw.githubusercontent.com/0xc4t/0xc4t.github.io/refs/heads/main/icons.jpg">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <script src="../theme.js"></script>
 
   <style>
    @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&display=swap');
 
      :root {
+        color-scheme: dark;
         --bg-color: #1e1e2e;
         --text-color: #cdd6f4;
         --link-color: #b4befe;
@@ -21,6 +23,20 @@
         --footer-color: #a6adc8;
         --code-bg: #11111b;
         --code-color: #f8f8f2;
+      }
+
+      :root[data-theme="light"] {
+        color-scheme: light;
+        --bg-color: #eff1f5;
+        --text-color: #4c4f69;
+        --link-color: #1e66f5;
+        --link-hover: #d20f39;
+        --nav-color: #8839ef;
+        --accent-color: #8839ef;
+        --border-color: #bcc0cc;
+        --footer-color: #6c6f85;
+        --code-bg: #e6e9ef;
+        --code-color: #3f4256;
       }
 
       * {
@@ -38,6 +54,7 @@
         padding: 20px;
         font-size: 14px;
         line-height: 1.6;
+        transition: background-color 0.2s ease, color 0.2s ease;
       }
 
       a {
@@ -107,6 +124,39 @@
 
       nav a:hover {
         transform: translateY(-2px);
+      }
+
+      .theme-toggle {
+        width: 32px;
+        height: 32px;
+        border: 1px solid var(--border-color);
+        border-radius: 8px;
+        background: transparent;
+        color: var(--nav-color);
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        margin-left: 2px;
+        vertical-align: middle;
+        transition: border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+      }
+
+      .theme-toggle:hover {
+        border-color: var(--link-hover);
+        color: var(--link-hover);
+        transform: translateY(-2px);
+      }
+
+      .theme-toggle:focus-visible {
+        outline: 2px solid var(--link-hover);
+        outline-offset: 3px;
+      }
+
+      .theme-toggle svg {
+        width: 17px;
+        height: 17px;
+        display: block;
       }
 
       hr {
