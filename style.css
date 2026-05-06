@@ -259,6 +259,11 @@
         text-align: left;
         transition: transform 0.2s ease;
       }
+
+      .links a {
+        text-decoration: underline;
+        text-underline-offset: 2px;
+      }
       
       .links p:hover {
         transform: translateX(5px);
