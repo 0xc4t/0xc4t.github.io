@@ -68,8 +68,16 @@
         padding: 16px;
         border-radius: 8px;
         overflow-x: auto;
+        overflow-y: hidden;
+        scrollbar-width: none;
+        -ms-overflow-style: none;
+        -webkit-overflow-scrolling: touch;
         line-height: 1.4;
         margin-bottom: 10px;
+      }
+
+      pre::-webkit-scrollbar {
+        display: none;
       }
 
       code {
@@ -260,7 +268,7 @@
         pre, code {
           font-size: 0.75rem;
           padding: 8px;
-          border-radius: 4px;
+          border-radius: 8px;
         }
 
         .social-icons a {
