@@ -12,6 +12,9 @@
         --footer-color: #a6adc8;
         --code-bg: #11111b;
         --code-color: #f8f8f2;
+        --inline-code-bg: rgba(180, 190, 254, 0.14);
+        --inline-code-color: #b4befe;
+        --inline-code-border: rgba(180, 190, 254, 0.22);
       }
 
       :root[data-theme="light"] {
@@ -26,6 +29,9 @@
         --footer-color: #6c6f85;
         --code-bg: #e6e9ef;
         --code-color: #3f4256;
+        --inline-code-bg: #e1e4f7;
+        --inline-code-color: #4b4bc5;
+        --inline-code-border: rgba(91, 91, 214, 0.22);
       }
 
       * {
@@ -97,16 +103,20 @@
       }
 
       code {
-        background-color: var(--code-bg);
-        color: var(--code-color);
+        background-color: var(--inline-code-bg);
+        color: var(--inline-code-color);
+        border: 1px solid var(--inline-code-border);
         font-family: "JetBrains Mono", monospace;
-        font-size: 0.9rem;
-        padding: 2px 6px;
+        font-size: 0.9em;
+        padding: 0.1em 0.35em;
         border-radius: 4px;
       }
 
       pre code {
         background-color: transparent;
+        color: inherit;
+        border: 0;
+        font-size: inherit;
         padding: 0;
         border-radius: 0;
       }
@@ -279,9 +289,13 @@
           margin-bottom: 5px;
         }
 
-        pre, code {
+        pre {
           font-size: 0.8rem;
           padding: 10px;
+        }
+
+        code {
+          font-size: 0.8em;
         }
 
         .social-icons a {
@@ -314,10 +328,14 @@
           font-size: 0.9rem;
         }
 
-        pre, code {
+        pre {
           font-size: 0.75rem;
           padding: 8px;
           border-radius: 8px;
+        }
+
+        code {
+          font-size: 0.75em;
         }
 
         .social-icons a {
