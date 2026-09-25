@@ -1,0 +1,48 @@
+{
+  "Certification/eJPT.pdf": { "desc": "eLearnSecurity Junior Penetration Tester — entry-level hands-on pentesting.", "url": "https://certs.ine.com/04e83be5-2a26-4367-9464-b8e7fcd9d9bd#acc.W0RmKMbL" },
+  "Certification/eCPPT.pdf": { "desc": "eLearnSecurity Certified Professional Penetration Tester — network & web exploitation.", "url": "https://certs.ine.com/fcd9d718-3cf3-424f-82a0-2ee8e8461070#acc.rZn27Xv9" },
+  "Certification/eWPTX.pdf": { "desc": "eLearnSecurity Web App Penetration Tester eXtreme — advanced web exploitation.", "url": "https://certs.ine.com/5bdd016d-3189-472e-a732-4f8fc0cb077d#acc.WG4SEFT5" },
+  "Certification/CRTA.pdf": { "desc": "Certified Red Team Analyst — red teaming fundamentals and Active Directory attacks.", "url": "https://www.credential.net/e7798f1f-1cab-42c3-96ea-ee905b5fa07f#acc.hGeWQwAq" },
+  "Certification/Varel_Valensio_Certified_Network_Security_Practitioner_CNSP.pdf": { "desc": "Certified Network Security Practitioner (CNSP) — network security assessment.", "url": "https://candidate.speedexam.net/certificate.aspx?SSTATE=am4131EniU8ntjp4bO5mXV9vZiRoy2lOD0tbxKJhqxtWx2yjjmQSNAdVTBUi7ASfaAxaw2VT91I4C3JvfiFGmwbagmnuIYv6TJQBrabih+I=" },
+
+  "Prolabs/Dante.pdf": { "desc": "Hack The Box Pro Lab: Dante — cert HTBCERT-3989DD6A0A.", "url": "https://www.hackthebox.com/certificates" },
+  "Prolabs/FullHouse.pdf": { "desc": "Hack The Box Mini Pro Lab: FullHouse — cert HTBCERT-EBF9322E77.", "url": "https://www.hackthebox.com/certificates" },
+  "Prolabs/P.O.O.pdf": { "desc": "Hack The Box Mini Pro Lab: P.O.O — cert HTBCERT-63B97F5675.", "url": "https://www.hackthebox.com/certificates" },
+
+  "HoF/hof-dhl.jpg": { "desc": "Wall of Fame — DHL Group vulnerability disclosure.", "url": "https://group.dhl.com/en/sustainability/governance/cyber-security/vulnerability-disclosure-policy.html" },
+  "HoF/hof-usgs.jpg": { "desc": "Hall of Fame — U.S. Geological Survey (USGS) VDP.", "url": "https://bugcrowd.com/engagements/usgs-vdp/hall_of_fames" },
+  "HoF/hof-teknokrat.jpg": { "desc": "Hall of Fame — Universitas Teknokrat Indonesia CSIRT.", "url": "https://csirt.teknokrat.ac.id/our-heroes/" },
+  "NASA/Latter-of-Nasa.pdf": "Letter of appreciation — NASA vulnerability disclosure.",
+  "HoF/basf.jpg": { "desc": "Hall of Fame — BASF responsible disclosure.", "url": "https://www.basf.com/global/en/legal/responsible-disclosure-statement" },
+  "swasta/idcloudhost.jpg": "Recognition — IDCloudHost.",
+  "swasta/strongnet.jpg": "Recognition — StrongNet.",
+  "swasta/alterra.jpg": "Recognition — Alterra.",
+  "swasta/git-aja.jpg": "Recognition — Git.aja.",
+  "swasta/upscale.pdf": "Recognition — Upscale.",
+  "swasta/amikom.pdf": "Recognition — Universitas AMIKOM Yogyakarta.",
+  "HoF/priz-guru.jpg": { "desc": "Hall of Fame — PRIZ Guru responsible disclosure.", "url": "https://www.priz.guru/priz-gurus-responsible-disclosure-policy/" },
+  "HoF/hof-stedtfabrikanten.jpg": { "desc": "Hall of Fame — Stadtfabrikanten.", "url": "https://stadtfabrikanten.org/en/security-policy" },
+  "HoF/hof-tim-group.jpg": { "desc": "Hall of Fame — TIM Group responsible disclosure.", "url": "https://www.gruppotim.it/en/footer/responsible-disclosure.html" },
+
+  "CSIRT/csirt-magelang.pdf": "Reported a vulnerability in Magelang Regency's e-government systems.",
+  "CSIRT/csirt-kulon-progo.pdf": "Reported a vulnerability in Kulon Progo government websites.",
+  "CSIRT/csirt-beltim.jpg": "Reported a web-app security flaw for Belitung Timur Diskominfo (Vulnerability Report).",
+  "CSIRT/csirt-unjaya.jpg": "Reported a vulnerability in a subdomain of Universitas Jenderal Achmad Yani Yogyakarta.",
+  "CSIRT/csirt-kebumen.pdf": "Reported vulnerabilities in subdomains of kebumenkab.go.id.",
+  "CSIRT/csirt-malang.pdf": "Reported a security flaw in malpro.malangkota.go.id.",
+  "CSIRT/csirt-ubp.pdf": "Reported a vulnerability in a UBP Karawang system.",
+  "CSIRT/csirt-bekasi.pdf": "Reported a vulnerability in a Bekasi city government website.",
+  "CSIRT/csirt-kpk.pdf": "Reported a vulnerability in KPK's e-learning application.",
+  "CSIRT/csirt-PDTT.pdf": "Recognized for helping secure the cyberspace of the Ministry of Villages (Kemendes PDTT).",
+  "CSIRT/csirt-kemenkes.jpg": "Reported a vulnerability in a Ministry of Health (Kemenkes RI) system.",
+  "CSIRT/csirt-bpk.jpg": { "desc": "Listed as a security reporter for BPK RI (Aug 2023).", "url": "https://csirt.bpk.go.id/posts/daftar-pelapor-keamanan" },
+  "CSIRT/csirt-jakarta.pdf": "Reported a vulnerability in a DKI Jakarta provincial government system.",
+
+  "BSSN-VVIP/bssn-vvip-jateng.pdf": "BSSN VVIP event security support — Central Java.",
+  "BSSN-VVIP/bssn-vvip-kulon-progo.pdf": "BSSN VVIP event security support — Kulon Progo.",
+  "BSSN-VVIP/bssn-vvip-jogja.jpg": "BSSN VVIP event security support — Yogyakarta.",
+
+  "CTF/Athena-CTF-2026.pdf": "Athena CTF 2026 — participation & achievement.",
+  "CTF/POLRI-CTF.pdf": "POLRI CTF — participant.",
+  "CTF/Redlimit-Meta4sec-CTF.pdf": "Redlimit Meta4sec CTF — finalist."
+}
