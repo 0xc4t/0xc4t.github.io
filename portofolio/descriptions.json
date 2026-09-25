@@ -4,6 +4,7 @@
   "Certification/eWPTX.pdf": { "desc": "eLearnSecurity Web App Penetration Tester eXtreme — advanced web exploitation.", "url": "https://certs.ine.com/5bdd016d-3189-472e-a732-4f8fc0cb077d#acc.WG4SEFT5" },
   "Certification/CRTA.pdf": { "desc": "Certified Red Team Analyst — red teaming fundamentals and Active Directory attacks.", "url": "https://www.credential.net/e7798f1f-1cab-42c3-96ea-ee905b5fa07f#acc.hGeWQwAq" },
   "Certification/Varel_Valensio_Certified_Network_Security_Practitioner_CNSP.pdf": { "desc": "Certified Network Security Practitioner (CNSP) — network security assessment.", "url": "https://candidate.speedexam.net/certificate.aspx?SSTATE=am4131EniU8ntjp4bO5mXV9vZiRoy2lOD0tbxKJhqxtWx2yjjmQSNAdVTBUi7ASfaAxaw2VT91I4C3JvfiFGmwbagmnuIYv6TJQBrabih+I=" },
+  "Certification/CAP.jpg": { "desc": "Certified AppSec Practitioner (CAP) — The SecOps Group, passed with Merit (ID 8369205).", "url": "https://pentestingexams.com/certificate-validation/" },
 
   "Prolabs/Dante.pdf": { "desc": "Hack The Box Pro Lab: Dante — cert HTBCERT-3989DD6A0A.", "url": "https://www.hackthebox.com/certificates" },
   "Prolabs/FullHouse.pdf": { "desc": "Hack The Box Mini Pro Lab: FullHouse — cert HTBCERT-EBF9322E77.", "url": "https://www.hackthebox.com/certificates" },
