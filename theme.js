@@ -21,7 +21,7 @@
   }
 
   function getPreferredTheme() {
-    return getStoredTheme() || (mediaQuery.matches ? "light" : "dark");
+    return getStoredTheme() || "dark";
   }
 
   function applyTheme(theme) {
@@ -197,7 +197,7 @@
       return;
     }
 
-    var theme = event.matches ? "light" : "dark";
+    var theme = "dark";
     applyTheme(theme);
 
     if (button) {
