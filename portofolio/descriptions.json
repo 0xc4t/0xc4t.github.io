@@ -9,6 +9,7 @@
   "Prolabs/Dante.pdf": { "desc": "Hack The Box Pro Lab: Dante — cert HTBCERT-3989DD6A0A.", "url": "https://www.hackthebox.com/certificates" },
   "Prolabs/FullHouse.pdf": { "desc": "Hack The Box Mini Pro Lab: FullHouse — cert HTBCERT-EBF9322E77.", "url": "https://www.hackthebox.com/certificates" },
   "Prolabs/P.O.O.pdf": { "desc": "Hack The Box Mini Pro Lab: P.O.O — cert HTBCERT-63B97F5675.", "url": "https://www.hackthebox.com/certificates" },
+  "Prolabs/Puppet.pdf": { "desc": "Hack The Box Mini Pro Lab: Puppet — cert HTBCERT-379C491D42.", "url": "https://www.hackthebox.com/certificates" },
 
   "HoF/hof-dhl.jpg": { "desc": "Wall of Fame — DHL Group vulnerability disclosure.", "url": "https://group.dhl.com/en/sustainability/governance/cyber-security/vulnerability-disclosure-policy.html" },
   "HoF/hof-usgs.jpg": { "desc": "Hall of Fame — U.S. Geological Survey (USGS) VDP.", "url": "https://bugcrowd.com/engagements/usgs-vdp/hall_of_fames" },
