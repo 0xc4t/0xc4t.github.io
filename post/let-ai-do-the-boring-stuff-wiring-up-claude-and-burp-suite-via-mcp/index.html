@@ -4,15 +4,15 @@
     <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Let AI Do the Boring Stuff: Wiring Up Claude and Burp Suite via MCP</title>
-    <link rel="icon" type="image/x-icon" href="https://0xc4t.re/icons.jpg">
+    <link rel="icon" type="image/x-icon" href="/icons.jpg">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Let AI Do the Boring Stuff: Wiring Up Claude and Burp Suite via MCP">
     <meta property="og:description" content="In fact, this setup literally saved my neck when I ended up double-booked on two projects in a single day. One engagement required a daily progress report, but I was physically onsite at another client’s office. My workaround? I brought two laptops. I set up Claude and the Burp MCP on Laptop A to handle the automated testing and prep the report, while I focused 100% on the onsite client with Laptop B. Worked like a charm, hahaha!">
     <meta property="og:site_name" content="0xc4t">
-    <meta property="og:image" content="https://miro.medium.com/v2/resize:fit:1400/format:webp/1*BOV0eVWT7p2hpVN98h_wIQ.png">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
+    <meta property="og:image" content="https://0xc4t.re/post/let-ai-do-the-boring-stuff-wiring-up-claude-and-burp-suite-via-mcp/cover.webp">
+    <meta property="og:image:width" content="1400">
+    <meta property="og:image:height" content="788">
     <link rel="stylesheet" href="../../style.css?v=20260613-1">
     <script src="../../theme.js?v=20260613-1"></script>
     <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "81ab0317a4f24dde96e3b68dd2b1e0e3"}'></script>
@@ -28,7 +28,7 @@
     <hr>
     <div id="content" class="content">
       <h2>Let AI Do the Boring Stuff: Wiring Up Claude and Burp Suite via MCP</h2>
-      <p><img alt="" src="https://miro.medium.com/v2/resize:fit:1400/format:webp/1*BOV0eVWT7p2hpVN98h_wIQ.png" /></p>
+      <p><img alt="" src="./cover.webp" width="1400" height="788" srcset="./cover-760.webp 760w, ./cover.webp 1400w" sizes="(max-width: 768px) calc(100vw - 20px), (max-width: 800px) calc(100vw - 40px), 760px" fetchpriority="high" /></p>
 <h3>TD;LR</h3>
 <p>Yo bro! Honestly, the main reason I’m writing this post is just to make the setup process easier for my buddies. I get asked how to configure this stuff all the time, and explaining it over and over gets a bit repetitive. So yeah, I figured it’s time to drop a proper article.</p>
 <p>As you can guess from the title, today we’re setting up a <strong>Model Context Protocol (MCP)</strong> server for Burp Suite. Think of it as building a direct bridge between Burp and Claude, allowing us to supercharge our automated pentesting workflow. For this hands-on walkthrough, we’re going to test it live against a PortSwigger lab, proxy our traffic straight through Burp, and have Claude automatically stash the working PoCs directly into our Burp Repeater tab.</p>
@@ -46,10 +46,10 @@
 <p>Now that we got the theory out of the way, let’s get our hands dirty and start setting this beast up!</p>
 <p>First things first, we need to install the MCP Server extension inside Burp Suite. Don’t worry if you don’t have a pro license because this extension works flawlessly on both Community and Professional editions.</p>
 <p>Head over to the <strong>Extensions</strong> tab, click on <strong>BApp Store</strong>, search for <strong>“MCP Server”</strong>, and hit <strong>Install</strong>.</p>
-<p><img alt="" src="https://miro.medium.com/v2/resize:fit:1190/1*GaT9IMfy4iPhEcu1zysryw.png" /></p>
+<p><img alt="" src="./screenshot-01.webp" width="1190" height="647" loading="lazy" decoding="async" /></p>
 <p>Once the installation is done, you will notice a brand new <strong>“MCP”</strong> tab pop up in your top navigation bar. Click on that tab, scroll all the way to the bottom, and hit the <strong>“Extract server proxy jar”</strong> button. A file dialog will prompt you to choose where you want to save the <code>.jar</code> file. Pick a clean folder in your workspace and remember that exact path because we are going to need it in a second!</p>
-<p><img alt="" src="https://miro.medium.com/v2/resize:fit:1190/1*3O_9dHvOzeLvn0jQHZJYng.png" /></p>
-<p><img alt="" src="https://miro.medium.com/v2/resize:fit:1190/1*PvCxV1WUqhYMQWtPtKmqmg.png" /></p>
+<p><img alt="" src="./screenshot-02.webp" width="1190" height="680" loading="lazy" decoding="async" /></p>
+<p><img alt="" src="./screenshot-03.webp" width="1190" height="661" loading="lazy" decoding="async" /></p>
 <p>Now that we have our proxy JAR ready to go, let’s hook it up to Claude. Quick heads-up here: I am not using the chunky Claude Desktop app for this setup. Instead, we are using <strong>Claude Code</strong> straight from the terminal because CLI is just way faster and fits our daily driver workflow much better. Let’s gas it up!</p>
 <p>Open up your terminal and run the following command:</p>
 <pre><code class="language-bash">claude mcp add burp --scope user -- java -jar /Users/0xc4t/pentest/web/mcp-proxy.jar --sse-url http://127.0.0.1:9876/
@@ -61,25 +61,25 @@
 <li><code>**-- java -jar /Users/0xc4t/pentest/web/mcp-proxy.jar**</code>: This executes the proxy JAR file we extracted earlier. Make sure to swap out my path with your own actual file location!</li>
 <li><code>**--sse-url [http://127.0.0.1:9876/](http://127.0.0.1:9876/)**</code>: This points the JAR proxy directly to the Burp MCP server endpoint that is currently listening on your local machine.</li>
 </ul>
-<p><img alt="" src="https://miro.medium.com/v2/resize:fit:1190/1*ZkcZsj_3vxT4g3_SiZ6Z-A.png" /></p>
+<p><img alt="" src="./screenshot-04.webp" width="1190" height="462" loading="lazy" decoding="async" /></p>
 <p>Once you run that command from the previous step, fire up Claude Code in your terminal and type <code>/mcp</code>. You should see <code>burp</code> (or whatever name you assigned to your server) show up as an active tool right there in the list.</p>
-<p><img alt="" src="https://miro.medium.com/v2/resize:fit:1190/1*AwObTkOGBd9bJXRNLWZlrw.png" /></p>
-<p><img alt="" src="https://miro.medium.com/v2/resize:fit:1190/1*j-dj1ewmGL5sVFoq1pPlkQ.png" /></p>
+<p><img alt="" src="./screenshot-05.webp" width="1190" height="670" loading="lazy" decoding="async" /></p>
+<p><img alt="" src="./screenshot-06.webp" width="1190" height="666" loading="lazy" decoding="async" /></p>
 <p>Boom! We are officially plugged in. Claude can now communicate directly with our running Burp Suite instance. Let’s take this new setup for a spin and test it against a live PortSwigger lab.</p>
 <p>For this example, I am targeting a basic IDOR (Insecure Direct Object References) lab just to show you how smooth the workflow is. When you are on an actual engagement, you can easily adapt and scale this methodology to fit whatever target scope you are hacking.</p>
-<p><img alt="" src="https://miro.medium.com/v2/resize:fit:1190/1*_IZD3P-tDxwvFcbyFwwCGQ.png" /></p>
+<p><img alt="" src="./screenshot-07.webp" width="1190" height="626" loading="lazy" decoding="async" /></p>
 <p>By the way, here is a quick tip on how I usually handle my prompts: I actually like to brainstorm with ChatGPT first to help me draft clean, highly tailored instructions based on the scope. The deeper your understanding of the target architecture, the more complex and aggressive testing you can delegate to Claude.</p>
 <p>Now, let’s put Claude Code to work and make it do the heavy lifting! We just feed it a simple prompt telling it to inspect our Burp HTTP history, analyze the parameters for parameter tampering or IDOR vulnerabilities, and automatically send any working Proof of Concepts straight into our Burp Repeater tab.</p>
 <p>Solve this "https://0a5d00460366860581964db9001100aa.web-security-academy.net" issue: save every request to Burp Suite. Then, if you find a solution or a way to solve this problem, save it to the Repeater and make sure the Repeater is functional.</p>
-<p><img alt="" src="https://miro.medium.com/v2/resize:fit:1190/1*WxVUMwCqgmZsG8yn-CMxwA.png" /></p>
+<p><img alt="" src="./screenshot-08.webp" width="1190" height="445" loading="lazy" decoding="async" /></p>
 <p>But man, you really cannot make this stuff up! Right as I was about to execute this practical demo for the blog post, my account hit the damn AI usage limit! What an absolute bad timing, hahaha. So I actually had to hit up my buddy and make him run the exact same prompt on his setup just so we could finish the testing and grab the proof. Hey, whatever works to get the job done, right? Let’s check out the results!</p>
-<p><img alt="" src="https://miro.medium.com/v2/resize:fit:1190/1*Un-Der3u-6YWrkfmHvewfw.png" /></p>
+<p><img alt="" src="./screenshot-09.webp" width="1190" height="633" loading="lazy" decoding="async" /></p>
 <p>And boom! My buddy ran the prompt on his setup and his AI completely crushed the lab for us.</p>
-<p><img alt="" src="https://miro.medium.com/v2/resize:fit:1190/1*RfIXDGyEWMJ55X4WIIFJaw.png" /></p>
+<p><img alt="" src="./screenshot-10.webp" width="1190" height="637" loading="lazy" decoding="async" /></p>
 <p>If you look at the PortSwigger web interface, the lab banner officially flipped to <strong>Solved</strong>. But the real magic is happening inside our proxy window. When we switch over to Burp Suite and click on the <strong>Repeater</strong> tab, we can see the exact working Proof of Concept sitting right there waiting for us.</p>
-<p><img alt="" src="https://miro.medium.com/v2/resize:fit:1190/1*OjjSbj9NP4fh_hWVmqxC1A.png" /></p>
+<p><img alt="" src="./screenshot-11.webp" width="1190" height="619" loading="lazy" decoding="async" /></p>
 <p>Claude literally read the target traffic from our HTTP history, spotted the IDOR vulnerability on the user endpoint, manipulated the parameter, and pushed the successful exploit directly into Repeater. This proves that our MCP bridge is running smoothly without a single hitch. No manual copying, no messy pasting, just pure automated synergy between our terminal AI and our proxy!</p>
-<p><img alt="" src="https://miro.medium.com/v2/resize:fit:1190/1*qt_XPX0NGtLtRBXmh-DXTQ.png" /></p>
+<p><img alt="" src="./screenshot-12.webp" width="1190" height="657" loading="lazy" decoding="async" /></p>
 <h3>Conclusion</h3>
 <p>At the end of the day, hooking up Claude Code to Burp Suite via Model Context Protocol is an absolute game changer for your daily web pentesting workflow. Setting up this bridge takes care of that tedious 40% of initial enumeration and parameter tampering, which frees up your mental energy for the complex logical vulnerabilities that actually require human intuition.</p>
 <p>Plus, as we saw with my crazy two-laptop situation during double engagements, having an AI junior pentester living inside your proxy loop lets you multitask efficiently without sacrificing the quality of your testing. Just remember one golden rule: always keep your target scopes clean and double-check whatever payloads the AI generates before firing them off against production environments. Never blindly trust the machine!</p>
