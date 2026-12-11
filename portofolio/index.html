@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - 0xc4t</title>
+  <link rel="icon" type="image/x-icon" href="/icons.jpg">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="/style.css?v=20260613-1">
+  <script src="/theme.js?v=20260613-1"></script>
+  <meta property="og:title" content="Portfolio - 0xc4t">
+  <meta property="og:description" content="Certifications, Hall of Fame, and CTF achievements.">
+  <style>
+    #content, #content h1, #content h2, .about, .skill, .skill .role, .skill .cap,
+    .cert .t, .cert .d, .cert .src { font-family:"JetBrains Mono", monospace; }
+    .cert-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(220px,1fr));
+                 gap:14px; margin:16px 0 32px; }
+    .cert { display:flex; flex-direction:column; border:none;
+            border-radius:8px; overflow:hidden; background:var(--code-bg); transition:.15s; }
+    .cert:hover { transform:translateY(-2px); }
+    .cert .pic { position:relative; display:block; }
+    .cert .pic img { width:100%; height:160px; object-fit:cover; object-position:top;
+                     background:#313244; display:block; }
+    .cert .badge { position:absolute; top:8px; right:8px; font-size:.62rem; font-weight:700;
+                   letter-spacing:.5px; background:#e06c75; color:#0d0f12; padding:2px 6px;
+                   border-radius:4px; }
+    .cert .t { padding:8px 10px 2px; font-size:.85rem; color:var(--text-color); font-weight:600; }
+    .cert .d { padding:0 10px 10px; font-size:.72rem; line-height:1.35; color:var(--footer-color); }
+    .cert .src { margin:auto 10px 12px; align-self:flex-start; font-size:.72rem; font-weight:600;
+                 color:var(--link-color); text-decoration:none; }
+    .cert .src:hover { text-decoration:underline; }
+    .about { line-height:1.6; color:var(--text-color); margin:12px 0 28px; text-align:justify; }
+    .about b { color:var(--accent-color); font-weight:600; }
+    .about a { color:var(--link-color); text-decoration:none; font-weight:600; white-space:nowrap; }
+    .about a:hover { text-decoration:underline; }
+    .skills { margin:12px 0 32px; }
+    .skill { padding:7px 0; }
+    .skill .role { display:block; color:var(--accent-color); font-weight:600; font-size:.95rem; }
+    .skill .cap { display:block; color:var(--text-color); font-size:.82rem; line-height:1.5; margin-top:2px; text-align:justify; }
+  </style>
+</head>
+<body>
+    <h1><a href="/">./0xc4t.re</a></h1>
+    <p class="slogan"><i>Web Security &amp; Active Directory Security</i></p>
+    <nav>
+      <a href="/">posts</a>
+      <a href="/portofolio">portofolio</a>
+      <a href="https://github.com/0xc4t">github</a>
+    </nav>
+    <hr>
+    <div id="content" class="content">
+      <h1>Portofolio</h1>
+      <p class="about">I'm <b>Varel Valensio</b>, a 19-year-old offensive-security specialist from
+        Indonesia who started penetration testing at 17. My focus is <b>Red Teaming</b> and
+        <b>Active Directory</b> pentesting, with hands-on experience across web applications, network
+        infrastructure, wireless, Android, and ATM/EDC systems. I'm certified in <b>eWPTX</b>,
+        <b>eCPPT</b>, and <b>eJPT</b> (plus CRTA and CNSP) and currently advancing through
+        <b>OSCP</b>, <b>CPTS</b>, <b>CPENT</b>, and <b>CRTO</b>. Through bug bounty and responsible
+        disclosure I've earned Hall of Fame recognition from organizations such as DHL, USGS, NASA,
+        and BASF, alongside dozens of Indonesian government CSIRTs and BSSN VVIP engagements. I'm
+        currently studying malware development at <b>Maldev Academy</b> and share my research as a
+        writer on Medium and this blog.
+        <a href="https://www.linkedin.com/in/varel-valensio/" target="_blank" rel="noopener">LinkedIn &#8599;</a></p>
+      <hr>
+      <h2>Skills</h2>
+      <div class="skills">
+        <div class="skill"><span class="role">Red Team Operator</span><span class="cap">Cobalt Strike &amp; C2 frameworks, malware development, AV/EDR evasion, Active Directory attack paths, and adversary simulation.</span></div>
+        <div class="skill"><span class="role">Penetration Tester</span><span class="cap">Web application, network &amp; infrastructure, Active Directory, wireless, Android, and ATM/EDC assessments.</span></div>
+        <div class="skill"><span class="role">Boot2Root Lab Creator</span><span class="cap">Design and build vulnerable boot2root machines and CTF-style challenges.</span></div>
+        <div class="skill"><span class="role">Ricing Linux</span><span class="cap">Daily-driver Linux customization — because aesthetics matter too. hahaha</span></div>
+      </div>
+      <hr>
+      <h2>Certifications</h2>
+      <div class="cert-grid">
+        <div class="cert"><a class="pic" href="/portofolio/assets/Certification/eWPTX.pdf" target="_blank"><span class="badge">PDF</span><img loading="lazy" src="/portofolio/assets/Certification/.thumbs/eWPTX.png" alt="eWPTX"></a><span class="t">eWPTX</span><span class="d">eLearnSecurity Web App Penetration Tester eXtreme — advanced web exploitation.</span><a class="src" href="https://certs.ine.com/5bdd016d-3189-472e-a732-4f8fc0cb077d#acc.WG4SEFT5" target="_blank" rel="noopener">verify &#8599;</a></div>
+        <div class="cert"><a class="pic" href="/portofolio/assets/Certification/eCPPT.pdf" target="_blank"><span class="badge">PDF</span><img loading="lazy" src="/portofolio/assets/Certification/.thumbs/eCPPT.png" alt="eCPPT"></a><span class="t">eCPPT</span><span class="d">eLearnSecurity Certified Professional Penetration Tester — network &amp; web exploitation.</span><a class="src" href="https://certs.ine.com/fcd9d718-3cf3-424f-82a0-2ee8e8461070#acc.rZn27Xv9" target="_blank" rel="noopener">verify &#8599;</a></div>
+        <div class="cert"><a class="pic" href="/portofolio/assets/Certification/eJPT.pdf" target="_blank"><span class="badge">PDF</span><img loading="lazy" src="/portofolio/assets/Certification/.thumbs/eJPT.png" alt="eJPT"></a><span class="t">eJPT</span><span class="d">eLearnSecurity Junior Penetration Tester — entry-level hands-on pentesting.</span><a class="src" href="https://certs.ine.com/04e83be5-2a26-4367-9464-b8e7fcd9d9bd#acc.W0RmKMbL" target="_blank" rel="noopener">verify &#8599;</a></div>
+        <div class="cert"><a class="pic" href="/portofolio/assets/Certification/CAP.jpg" target="_blank"><img loading="lazy" src="/portofolio/assets/Certification/CAP.jpg" alt="CAP"></a><span class="t">CAP</span><span class="d">Certified AppSec Practitioner (CAP) — The SecOps Group, passed with Merit (ID 8369205).</span><a class="src" href="https://pentestingexams.com/certificate-validation/" target="_blank" rel="noopener">verify &#8599;</a></div>
+        <div class="cert"><a class="pic" href="/portofolio/assets/Certification/CRTA.pdf" target="_blank"><span class="badge">PDF</span><img loading="lazy" src="/portofolio/assets/Certification/.thumbs/CRTA.png" alt="CRTA"></a><span class="t">CRTA</span><span class="d">Certified Red Team Analyst — red teaming fundamentals and Active Directory attacks.</span><a class="src" href="https://www.credential.net/e7798f1f-1cab-42c3-96ea-ee905b5fa07f#acc.hGeWQwAq" target="_blank" rel="noopener">verify &#8599;</a></div>
+        <div class="cert"><a class="pic" href="/portofolio/assets/Certification/Varel_Valensio_Certified_Network_Security_Practitioner_CNSP.pdf" target="_blank"><span class="badge">PDF</span><img loading="lazy" src="/portofolio/assets/Certification/.thumbs/Varel_Valensio_Certified_Network_Security_Practitioner_CNSP.png" alt="Varel Valensio Certified Network Security Practitioner CNSP"></a><span class="t">Varel Valensio Certified Network Security Practitioner CNSP</span><span class="d">Certified Network Security Practitioner (CNSP) — network security assessment.</span><a class="src" href="https://candidate.speedexam.net/certificate.aspx?SSTATE=am4131EniU8ntjp4bO5mXV9vZiRoy2lOD0tbxKJhqxtWx2yjjmQSNAdVTBUi7ASfaAxaw2VT91I4C3JvfiFGmwbagmnuIYv6TJQBrabih+I=" target="_blank" rel="noopener">verify &#8599;</a></div>
+      </div>
+      <hr>
+      <h2>Pro Labs</h2>
+      <div class="cert-grid">
+        <div class="cert"><a class="pic" href="/portofolio/assets/Prolabs/Dante.pdf" target="_blank"><span class="badge">PDF</span><img loading="lazy" src="/portofolio/assets/Prolabs/.thumbs/Dante.png" alt="Dante"></a><span class="t">Dante</span><span class="d">Hack The Box Pro Lab: Dante — cert HTBCERT-3989DD6A0A.</span><a class="src" href="https://www.hackthebox.com/certificates" target="_blank" rel="noopener">verify &#8599;</a></div>
+        <div class="cert"><a class="pic" href="/portofolio/assets/Prolabs/FullHouse.pdf" target="_blank"><span class="badge">PDF</span><img loading="lazy" src="/portofolio/assets/Prolabs/.thumbs/FullHouse.png" alt="FullHouse"></a><span class="t">FullHouse</span><span class="d">Hack The Box Mini Pro Lab: FullHouse — cert HTBCERT-EBF9322E77.</span><a class="src" href="https://www.hackthebox.com/certificates" target="_blank" rel="noopener">verify &#8599;</a></div>
+        <div class="cert"><a class="pic" href="/portofolio/assets/Prolabs/P.O.O.pdf" target="_blank"><span class="badge">PDF</span><img loading="lazy" src="/portofolio/assets/Prolabs/.thumbs/P.O.O.png" alt="P.O.O"></a><span class="t">P.O.O</span><span class="d">Hack The Box Mini Pro Lab: P.O.O — cert HTBCERT-63B97F5675.</span><a class="src" href="https://www.hackthebox.com/certificates" target="_blank" rel="noopener">verify &#8599;</a></div>
+        <div class="cert"><a class="pic" href="/portofolio/assets/Prolabs/Puppet.pdf" target="_blank"><span class="badge">PDF</span><img loading="lazy" src="/portofolio/assets/Prolabs/.thumbs/Puppet.png" alt="Puppet"></a><span class="t">Puppet</span><span class="d">Hack The Box Mini Pro Lab: Puppet — cert HTBCERT-379C491D42.</span><a class="src" href="https://www.hackthebox.com/certificates" target="_blank" rel="noopener">verify &#8599;</a></div>
+      </div>
+      <hr>
+      <h2>Hall of Fame &amp; Bug Bounty</h2>
+      <div class="cert-grid">
+        <div class="cert"><a class="pic" href="/portofolio/assets/HoF/basf.jpg" target="_blank"><img loading="lazy" src="/portofolio/assets/HoF/basf.jpg" alt="BASF"></a><span class="t">BASF</span><span class="d">Hall of Fame — BASF responsible disclosure.</span><a class="src" href="https://www.basf.com/global/en/legal/responsible-disclosure-statement" target="_blank" rel="noopener">verify &#8599;</a></div>
+        <div class="cert"><a class="pic" href="/portofolio/assets/HoF/hof-dhl.jpg" target="_blank"><img loading="lazy" src="/portofolio/assets/HoF/hof-dhl.jpg" alt="HoF DHL"></a><span class="t">HoF DHL</span><span class="d">Wall of Fame — DHL Group vulnerability disclosure.</span><a class="src" href="https://group.dhl.com/en/sustainability/governance/cyber-security/vulnerability-disclosure-policy.html" target="_blank" rel="noopener">verify &#8599;</a></div>
+        <div class="cert"><a class="pic" href="/portofolio/assets/HoF/hof-stedtfabrikanten.jpg" target="_blank"><img loading="lazy" src="/portofolio/assets/HoF/hof-stedtfabrikanten.jpg" alt="HoF Stedtfabrikanten"></a><span class="t">HoF Stedtfabrikanten</span><span class="d">Hall of Fame — Stadtfabrikanten.</span><a class="src" href="https://stadtfabrikanten.org/en/security-policy" target="_blank" rel="noopener">verify &#8599;</a></div>
+        <div class="cert"><a class="pic" href="/portofolio/assets/HoF/hof-teknokrat.jpg" target="_blank"><img loading="lazy" src="/portofolio/assets/HoF/hof-teknokrat.jpg" alt="HoF Teknokrat"></a><span class="t">HoF Teknokrat</span><span class="d">Hall of Fame — Universitas Teknokrat Indonesia CSIRT.</span><a class="src" href="https://csirt.teknokrat.ac.id/our-heroes/" target="_blank" rel="noopener">verify &#8599;</a></div>
+        <div class="cert"><a class="pic" href="/portofolio/assets/HoF/hof-tim-group.jpg" target="_blank"><img loading="lazy" src="/portofolio/assets/HoF/hof-tim-group.jpg" alt="HoF TIM Group"></a><span class="t">HoF TIM Group</span><span class="d">Hall of Fame — TIM Group responsible disclosure.</span><a class="src" href="https://www.gruppotim.it/en/footer/responsible-disclosure.html" target="_blank" rel="noopener">verify &#8599;</a></div>
+        <div class="cert"><a class="pic" href="/portofolio/assets/HoF/hof-usgs.jpg" target="_blank"><img loading="lazy" src="/portofolio/assets/HoF/hof-usgs.jpg" alt="HoF USGS"></a><span class="t">HoF USGS</span><span class="d">Hall of Fame — U.S. Geological Survey (USGS) VDP.</span><a class="src" href="https://bugcrowd.com/engagements/usgs-vdp/hall_of_fames" target="_blank" rel="noopener">verify &#8599;</a></div>
+        <div class="cert"><a class="pic" href="/portofolio/assets/HoF/priz-guru.jpg" target="_blank"><img loading="lazy" src="/portofolio/assets/HoF/priz-guru.jpg" alt="PRIZ Guru"></a><span class="t">PRIZ Guru</span><span class="d">Hall of Fame — PRIZ Guru responsible disclosure.</span><a class="src" href="https://www.priz.guru/priz-gurus-responsible-disclosure-policy/" target="_blank" rel="noopener">verify &#8599;</a></div>
+      </div>
+      <hr>
+      <h2>Recognition &amp; Appreciation</h2>
+      <div class="cert-grid">
+        <div class="cert"><a class="pic" href="/portofolio/assets/swasta/alterra.jpg" target="_blank"><img loading="lazy" src="/portofolio/assets/swasta/alterra.jpg" alt="Alterra"></a><span class="t">Alterra</span><span class="d">Recognition — Alterra.</span></div>
+        <div class="cert"><a class="pic" href="/portofolio/assets/swasta/amikom.pdf" target="_blank"><span class="badge">PDF</span><img loading="lazy" src="/portofolio/assets/swasta/.thumbs/amikom.png" alt="AMIKOM"></a><span class="t">AMIKOM</span><span class="d">Recognition — Universitas AMIKOM Yogyakarta.</span></div>
+        <div class="cert"><a class="pic" href="/portofolio/assets/swasta/git-aja.jpg" target="_blank"><img loading="lazy" src="/portofolio/assets/swasta/git-aja.jpg" alt="Git Aja"></a><span class="t">Git Aja</span><span class="d">Recognition — Git.aja.</span></div>
+        <div class="cert"><a class="pic" href="/portofolio/assets/swasta/IDCloudHost.jpg" target="_blank"><img loading="lazy" src="/portofolio/assets/swasta/IDCloudHost.jpg" alt="IDCloudHost"></a><span class="t">IDCloudHost</span><span class="d">Recognition — IDCloudHost.</span></div>
+        <div class="cert"><a class="pic" href="/portofolio/assets/swasta/strongnet.jpg" target="_blank"><img loading="lazy" src="/portofolio/assets/swasta/strongnet.jpg" alt="Strongnet"></a><span class="t">Strongnet</span><span class="d">Recognition — StrongNet.</span></div>
+        <div class="cert"><a class="pic" href="/portofolio/assets/swasta/upscale.pdf" target="_blank"><span class="badge">PDF</span><img loading="lazy" src="/portofolio/assets/swasta/.thumbs/upscale.png" alt="Upscale"></a><span class="t">Upscale</span><span class="d">Recognition — Upscale.</span></div>
+      </div>
+      <hr>
+      <h2>NASA</h2>
+      <div class="cert-grid">
+        <div class="cert"><a class="pic" href="/portofolio/assets/NASA/Latter-of-Nasa.pdf" target="_blank"><span class="badge">PDF</span><img loading="lazy" src="/portofolio/assets/NASA/.thumbs/Latter-of-Nasa.png" alt="Latter of Nasa"></a><span class="t">Latter of Nasa</span><span class="d">Letter of appreciation — NASA vulnerability disclosure.</span></div>
+      </div>
+      <hr>
+      <h2>CSIRT Recognition</h2>
+      <div class="cert-grid">
+        <div class="cert"><a class="pic" href="/portofolio/assets/CSIRT/csirt-bekasi.pdf" target="_blank"><span class="badge">PDF</span><img loading="lazy" src="/portofolio/assets/CSIRT/.thumbs/csirt-bekasi.png" alt="CSIRT Bekasi"></a><span class="t">CSIRT Bekasi</span><span class="d">Reported a vulnerability in a Bekasi city government website.</span></div>
+        <div class="cert"><a class="pic" href="/portofolio/assets/CSIRT/csirt-beltim.jpg" target="_blank"><img loading="lazy" src="/portofolio/assets/CSIRT/csirt-beltim.jpg" alt="CSIRT Beltim"></a><span class="t">CSIRT Beltim</span><span class="d">Reported a web-app security flaw for Belitung Timur Diskominfo (Vulnerability Report).</span></div>
+        <div class="cert"><a class="pic" href="/portofolio/assets/CSIRT/csirt-bpk.jpg" target="_blank"><img loading="lazy" src="/portofolio/assets/CSIRT/csirt-bpk.jpg" alt="CSIRT BPK"></a><span class="t">CSIRT BPK</span><span class="d">Listed as a security reporter for BPK RI (Aug 2023).</span><a class="src" href="https://csirt.bpk.go.id/posts/daftar-pelapor-keamanan" target="_blank" rel="noopener">verify &#8599;</a></div>
+        <div class="cert"><a class="pic" href="/portofolio/assets/CSIRT/csirt-jakarta.pdf" target="_blank"><span class="badge">PDF</span><img loading="lazy" src="/portofolio/assets/CSIRT/.thumbs/csirt-jakarta.png" alt="CSIRT Jakarta"></a><span class="t">CSIRT Jakarta</span><span class="d">Reported a vulnerability in a DKI Jakarta provincial government system.</span></div>
+        <div class="cert"><a class="pic" href="/portofolio/assets/CSIRT/csirt-kebumen.pdf" target="_blank"><span class="badge">PDF</span><img loading="lazy" src="/portofolio/assets/CSIRT/.thumbs/csirt-kebumen.png" alt="CSIRT Kebumen"></a><span class="t">CSIRT Kebumen</span><span class="d">Reported vulnerabilities in subdomains of kebumenkab.go.id.</span></div>
+        <div class="cert"><a class="pic" href="/portofolio/assets/CSIRT/csirt-kemenkes.jpg" target="_blank"><img loading="lazy" src="/portofolio/assets/CSIRT/csirt-kemenkes.jpg" alt="CSIRT Kemenkes"></a><span class="t">CSIRT Kemenkes</span><span class="d">Reported a vulnerability in a Ministry of Health (Kemenkes RI) system.</span></div>
+        <div class="cert"><a class="pic" href="/portofolio/assets/CSIRT/csirt-kpk.pdf" target="_blank"><span class="badge">PDF</span><img loading="lazy" src="/portofolio/assets/CSIRT/.thumbs/csirt-kpk.png" alt="CSIRT KPK"></a><span class="t">CSIRT KPK</span><span class="d">Reported a vulnerability in KPK&#x27;s e-learning application.</span></div>
+        <div class="cert"><a class="pic" href="/portofolio/assets/CSIRT/csirt-kulon-progo.pdf" target="_blank"><span class="badge">PDF</span><img loading="lazy" src="/portofolio/assets/CSIRT/.thumbs/csirt-kulon-progo.png" alt="CSIRT Kulon Progo"></a><span class="t">CSIRT Kulon Progo</span><span class="d">Reported a vulnerability in Kulon Progo government websites.</span></div>
+        <div class="cert"><a class="pic" href="/portofolio/assets/CSIRT/csirt-magelang.pdf" target="_blank"><span class="badge">PDF</span><img loading="lazy" src="/portofolio/assets/CSIRT/.thumbs/csirt-magelang.png" alt="CSIRT Magelang"></a><span class="t">CSIRT Magelang</span><span class="d">Reported a vulnerability in Magelang Regency&#x27;s e-government systems.</span></div>
+        <div class="cert"><a class="pic" href="/portofolio/assets/CSIRT/csirt-malang.pdf" target="_blank"><span class="badge">PDF</span><img loading="lazy" src="/portofolio/assets/CSIRT/.thumbs/csirt-malang.png" alt="CSIRT Malang"></a><span class="t">CSIRT Malang</span><span class="d">Reported a security flaw in malpro.malangkota.go.id.</span></div>
+        <div class="cert"><a class="pic" href="/portofolio/assets/CSIRT/csirt-PDTT.pdf" target="_blank"><span class="badge">PDF</span><img loading="lazy" src="/portofolio/assets/CSIRT/.thumbs/csirt-PDTT.png" alt="CSIRT PDTT"></a><span class="t">CSIRT PDTT</span><span class="d">Recognized for helping secure the cyberspace of the Ministry of Villages (Kemendes PDTT).</span></div>
+        <div class="cert"><a class="pic" href="/portofolio/assets/CSIRT/csirt-ubp.pdf" target="_blank"><span class="badge">PDF</span><img loading="lazy" src="/portofolio/assets/CSIRT/.thumbs/csirt-ubp.png" alt="CSIRT UBP"></a><span class="t">CSIRT UBP</span><span class="d">Reported a vulnerability in a UBP Karawang system.</span></div>
+        <div class="cert"><a class="pic" href="/portofolio/assets/CSIRT/csirt-unjaya.jpg" target="_blank"><img loading="lazy" src="/portofolio/assets/CSIRT/csirt-unjaya.jpg" alt="CSIRT Unjaya"></a><span class="t">CSIRT Unjaya</span><span class="d">Reported a vulnerability in a subdomain of Universitas Jenderal Achmad Yani Yogyakarta.</span></div>
+      </div>
+      <hr>
+      <h2>BSSN VVIP Engagements</h2>
+      <div class="cert-grid">
+        <div class="cert"><a class="pic" href="/portofolio/assets/BSSN-VVIP/bssn-vvip-jateng.pdf" target="_blank"><span class="badge">PDF</span><img loading="lazy" src="/portofolio/assets/BSSN-VVIP/.thumbs/bssn-vvip-jateng.png" alt="BSSN VVIP Jateng"></a><span class="t">BSSN VVIP Jateng</span><span class="d">BSSN VVIP event security support — Central Java.</span></div>
+        <div class="cert"><a class="pic" href="/portofolio/assets/BSSN-VVIP/bssn-vvip-jogja.jpg" target="_blank"><img loading="lazy" src="/portofolio/assets/BSSN-VVIP/bssn-vvip-jogja.jpg" alt="BSSN VVIP Jogja"></a><span class="t">BSSN VVIP Jogja</span><span class="d">BSSN VVIP event security support — Yogyakarta.</span></div>
+        <div class="cert"><a class="pic" href="/portofolio/assets/BSSN-VVIP/bssn-vvip-kulon-progo.pdf" target="_blank"><span class="badge">PDF</span><img loading="lazy" src="/portofolio/assets/BSSN-VVIP/.thumbs/bssn-vvip-kulon-progo.png" alt="BSSN VVIP Kulon Progo"></a><span class="t">BSSN VVIP Kulon Progo</span><span class="d">BSSN VVIP event security support — Kulon Progo.</span></div>
+      </div>
+      <hr>
+      <h2>Capture The Flag</h2>
+      <div class="cert-grid">
+        <div class="cert"><a class="pic" href="/portofolio/assets/CTF/Athena-CTF-2026.pdf" target="_blank"><span class="badge">PDF</span><img loading="lazy" src="/portofolio/assets/CTF/.thumbs/Athena-CTF-2026.png" alt="Athena CTF 2026"></a><span class="t">Athena CTF 2026</span><span class="d">Athena CTF 2026 — participation &amp; achievement.</span></div>
+        <div class="cert"><a class="pic" href="/portofolio/assets/CTF/POLRI-CTF.pdf" target="_blank"><span class="badge">PDF</span><img loading="lazy" src="/portofolio/assets/CTF/.thumbs/POLRI-CTF.png" alt="POLRI CTF"></a><span class="t">POLRI CTF</span><span class="d">POLRI CTF — participant.</span></div>
+        <div class="cert"><a class="pic" href="/portofolio/assets/CTF/Redlimit-Meta4sec-CTF.pdf" target="_blank"><span class="badge">PDF</span><img loading="lazy" src="/portofolio/assets/CTF/.thumbs/Redlimit-Meta4sec-CTF.png" alt="Redlimit Meta4sec CTF"></a><span class="t">Redlimit Meta4sec CTF</span><span class="d">Redlimit Meta4sec CTF — finalist.</span></div>
+      </div>
+    </div>
+    <div class="social-icons">
+      <a href="https://www.instagram.com/0xc4t" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://x.com/0x0c4t" target="_blank"><i class="fab fa-x-twitter"></i></a>
+    </div>
+    <div class="footer">&copy; 2026 0xc4t</div>
+</body>
+</html>
