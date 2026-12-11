@@ -1,6 +1,53 @@
-  @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&display=swap');
+@font-face {
+  font-family: "JetBrainsMono Nerd Font";
+  src: url("/assets/fonts/jetbrainsmono-nerd-regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "JetBrainsMono Nerd Font";
+  src: url("/assets/fonts/jetbrainsmono-nerd-semibold.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "JetBrainsMono Nerd Font";
+  src: url("/assets/fonts/jetbrainsmono-nerd-bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "JetBrainsMono Nerd Font";
+  src: url("/assets/fonts/jetbrainsmono-nerd-italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "JetBrainsMono Nerd Font";
+  src: url("/assets/fonts/jetbrainsmono-nerd-semibolditalic.woff2") format("woff2");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "JetBrainsMono Nerd Font";
+  src: url("/assets/fonts/jetbrainsmono-nerd-bolditalic.woff2") format("woff2");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
 
       :root {
+        --site-font: "JetBrainsMono Nerd Font", "JetBrains Mono", monospace;
         color-scheme: dark;
         --bg-color: #1e1e2e;
         --text-color: #cdd6f4;
@@ -48,13 +95,17 @@
       body {
         background-color: var(--bg-color);
         color: var(--text-color);
-        font-family: "JetBrains Mono", monospace;
+        font-family: var(--site-font);
         max-width: 800px;
         margin: 40px auto;
         padding: 20px;
         font-size: 14px;
         line-height: 1.6;
         transition: background-color 0.2s ease, color 0.2s ease;
+      }
+
+      button, input, select, textarea {
+        font-family: inherit;
       }
 
       a {
@@ -90,7 +141,7 @@
       pre {
         background-color: var(--code-bg);
         color: var(--code-color);
-        font-family: "JetBrains Mono", monospace;
+        font-family: var(--site-font);
         font-size: 0.9rem;
         padding: 16px;
         border-radius: 8px;
@@ -176,7 +227,7 @@
         background-color: var(--inline-code-bg);
         color: var(--inline-code-color);
         border: 1px solid var(--inline-code-border);
-        font-family: "JetBrains Mono", monospace;
+        font-family: var(--site-font);
         font-size: 0.9em;
         padding: 0.1em 0.35em;
         border-radius: 4px;

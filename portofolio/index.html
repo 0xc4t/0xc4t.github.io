@@ -6,13 +6,13 @@
   <title>Portfolio - 0xc4t</title>
   <link rel="icon" type="image/x-icon" href="/icons.jpg">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-  <link rel="stylesheet" href="/style.css?v=20260613-1">
+  <link rel="stylesheet" href="/style.css?v=20261211-1">
   <script src="/theme.js?v=20260613-1"></script>
   <meta property="og:title" content="Portfolio - 0xc4t">
   <meta property="og:description" content="Certifications, Hall of Fame, and CTF achievements.">
   <style>
     #content, #content h1, #content h2, .about, .skill, .skill .role, .skill .cap,
-    .cert .t, .cert .d, .cert .src { font-family:"JetBrains Mono", monospace; }
+    .cert .t, .cert .d, .cert .src { font-family:var(--site-font); }
     .cert-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(220px,1fr));
                  gap:14px; margin:16px 0 32px; }
     .cert { display:flex; flex-direction:column; border:none;
@@ -53,7 +53,7 @@
       <p class="about">I'm <b>Varel Valensio</b>, a 19-year-old offensive-security specialist from
         Indonesia who started penetration testing at 17. My focus is <b>Red Teaming</b> and
         <b>Active Directory</b> pentesting, with hands-on experience across web applications, network
-        infrastructure, wireless, Android, and ATM/EDC systems. I'm certified in <b>eWPTX</b>,
+        infrastructure, wireless networks, mobile applications, and ATM/EDC systems. I'm certified in <b>eWPTX</b>,
         <b>eCPPT</b>, and <b>eJPT</b> (plus CRTA and CNSP) and currently advancing through
         <b>OSCP</b>, <b>CPTS</b>, <b>CPENT</b>, and <b>CRTO</b>. Through bug bounty and responsible
         disclosure I've earned Hall of Fame recognition from organizations such as DHL, USGS, NASA,
@@ -64,10 +64,22 @@
       <hr>
       <h2>Skills</h2>
       <div class="skills">
-        <div class="skill"><span class="role">Red Team Operator</span><span class="cap">Cobalt Strike &amp; C2 frameworks, malware development, AV/EDR evasion, Active Directory attack paths, and adversary simulation.</span></div>
-        <div class="skill"><span class="role">Penetration Tester</span><span class="cap">Web application, network &amp; infrastructure, Active Directory, wireless, Android, and ATM/EDC assessments.</span></div>
-        <div class="skill"><span class="role">Boot2Root Lab Creator</span><span class="cap">Design and build vulnerable boot2root machines and CTF-style challenges.</span></div>
-        <div class="skill"><span class="role">Ricing Linux</span><span class="cap">Daily-driver Linux customization — because aesthetics matter too. hahaha</span></div>
+        <div class="skill">
+          <span class="role">Red Team Operator</span>
+          <span class="cap">Adversary emulation with MITRE CALDERA, command and control (C2) with Cobalt Strike and other frameworks, Active Directory attack path analysis, malware development, and AV/EDR evasion.</span>
+        </div>
+        <div class="skill">
+          <span class="role">Penetration Tester</span>
+          <span class="cap">Security assessments across web and mobile applications, network infrastructure, Active Directory, wireless networks, and ATM/EDC systems. Source code review supported by static analysis with SonarQube.</span>
+        </div>
+        <div class="skill">
+          <span class="role">Boot2Root Lab Creator</span>
+          <span class="cap">Design and build vulnerable boot2root machines and capture-the-flag (CTF) challenges.</span>
+        </div>
+        <div class="skill">
+          <span class="role">Linux Customization</span>
+          <span class="cap">Customize my daily Linux desktop and workflow.</span>
+        </div>
       </div>
       <hr>
       <h2>Certifications</h2>
